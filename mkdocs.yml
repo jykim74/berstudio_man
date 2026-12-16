@@ -1,1 +1,111 @@
-site_name: My Docs
+site_name: BERStudio Manual
+site_url: https://jykim74.github.io/berstudio_man/
+site_description: BERStudio user manual - ASN.1 BER/DER decoder and editor with PKI, cryptography, PKI protocol, and KMIP TTLV tools.
+site_author: JayKim
+
+theme:
+  name: material
+  language: en
+  favicon: assets/BERStudio_64.png
+  logo: assets/BERStudio_64.png
+  custom_dir: overrides
+  palette:
+    primary: indigo
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+extra:
+  analytics:
+    provider: google
+    property: G-RL3NFF6MPP
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+
+plugins:
+  - search
+
+nav:
+  - Home: index.md
+  - User Guide:
+    - Main Window: guide/MAINWINDOW_EN.md
+    - TTLV View: guide/TTLV_MAINWINDOW_EN.md
+    - Edit:
+      - Find: guide/FIND_DLG_EN.md
+
+    - Tool:
+      - Decode BER: guide/DECODE_DATA_DLG_EN.md
+      - Data Converter: guide/DATA_CONVERTER_DLG_EN.md
+      - Num Converter: guide/NUM_CONVERTER_DLG_EN.md
+      - OID Information: guide/OID_INFO_DLG_EN.md
+      - Make BER: guide/MAKE_BER_DLG_EN.md
+      - Check BER: guide/BER_CHECK_DLG_EN.md
+      - Get BER from URI: guide/GET_URI_DLG_EN.md
+      - BER Compare: guide/BER_COMPARE_DLG_EN.md
+      - Binary View: guide/BIN_VIEW_DLG_EN.md
+      - Text View: guide/TEXT_VIEW_DLG_EN.md
+
+    - Cryptography:
+      - Key Manage: guide/KEY_MAN_DLG_EN.md
+      - Hash: guide/GEN_HASH_DLG_EN.md
+      - Message Authentication Code: guide/GEN_MAC_DLG_EN.md
+      - Encrypt/Decrypt: guide/ENC_DEC_DLG_EN.md
+      - Sign/Verify: guide/SIGN_VERIFY_DLG_EN.md
+      - PubKey Encrypt/Decrypt: guide/PUB_ENC_DEC_DLG_EN.md
+      - Key Agreement: guide/KEY_AGREE_DLG_EN.md
+      - PKCS7: guide/PKCS7_DLG_EN.md
+      - Shamir Secret Sharing: guide/SSS_DLG_EN.md
+      - Certificate Path Validation: guide/CERT_PVD_DLG_EN.md
+      - OTP Generator: guide/GEN_OTP_DLG_EN.md
+      - VID: guide/VID_DLG_EN.md
+      - BN Calculator: guide/BN_CALC_DLG_EN.md
+      - Make PrivateKey: guide/MAKE_PRI_KEY_DLG_EN.md
+
+    - Service:
+      - KeyPair Manage: guide/KEY_PAIR_MAN_DLG_EN.md
+      - Certificate Manage: guide/CERT_MAN_DLG_EN.md
+      - Key List: guide/KEY_LIST_DLG_EN.md
+      - SSL Check: guide/SSL_CHECK_DLG_EN.md
+      - X509 Compare: guide/X509_COMPARE_DLG_EN.md
+      - Document Signer: guide/DOC_SIGNER_DLG_EN.md
+      - PDF Signer: guide/PDF_SIGNER_DLG_EN.md
+      - CAVP: guide/CAVP_DLG_EN.md
+
+    - Protocol:
+      - OCSP Client: guide/OCSP_CLIENT_DLG_EN.md
+      - OCSP Response: guide/OCSP_RSP_DLG_EN.md
+      - TSP Client: guide/TSP_CLIENT_DLG_EN.md
+      - CMP Client: guide/CMP_CLIENT_DLG_EN.md
+      - CMP Message: guide/CMP_INFO_DLG_EN.md
+      - SCEP Client: guide/SCEP_CLIENT_DLG_EN.md
+      - ACME Client: guide/ACME_CLIENT_DLG_EN.md
+      - EST Client: guide/EST_CLIENT_DLG_EN.md
+
+    - KMIP:
+      - Decode TTLV: guide/DECODE_TTLV_DLG_EN.md
+      - Make TTLV: guide/MAKE_TTLV_DLG_EN.md
+      - TTLV Encoder: guide/TTLV_ENCODER_DLG_EN.md
+      - TTLV Client: guide/TTLV_CLIENT_DLG_EN.md
+
+    - Help:
+      - Settings: guide/SETTINGS_DLG_EN.md
+      - Content: guide/CONTENT_MAIN_EN.md
+      - License Information: guide/LCN_INFO_DLG_EN.md
+
+    - Detail View:
+      - Certificate Information: guide/CERT_INFO_DLG_EN.md
+      - CRL Information: guide/CRL_INFO_DLG_EN.md
+      - CSR Information: guide/CSR_INFO_DLG_EN.md
+      - CMS Information: guide/CMS_INFO_DLG_EN.md
+      - Private Key Information: guide/PRI_KEY_INFO_DLG_EN.md
+      - Export: guide/EXPORT_DLG_EN.md
+
+copyright: Copyright &copy; 2016 - 2026 JayKim, Maintained by the <a href="https://jykim74.github.io/wiki">JKLab</a>.
