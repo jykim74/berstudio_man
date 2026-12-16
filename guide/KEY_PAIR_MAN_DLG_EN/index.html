@@ -1352,6 +1352,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#list-tab" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1378,6 +1389,39 @@
     <span class="md-ellipsis">
       
         How to Make a CSR
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2447,6 +2491,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#list-tab" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2479,6 +2534,39 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -2500,6 +2588,8 @@
 <p>The <strong>KeyPair Manager</strong> stores key pairs and runs key tasks such as CSR creation and private key encryption. Open it from <strong>Service &gt; KeyPair Manage</strong>.</p>
 <p><img alt="BERStudio KeyPair Manager dialog on the List tab with stored key pairs and action buttons" src="../../images/key_pair_man_dlg.png" /></p>
 <p><em>Figure 1. KeyPair Manager dialog.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p>A <strong>key pair</strong> is a private key and its public key. KeyPair Manage is a small key store. It saves each key pair in a folder (<strong>KeyPair Path</strong>) so you can reuse it in Sign/Verify, PubKey Encrypt/Decrypt, PKCS7, and other dialogs. It also creates <strong>CSRs</strong> (certificate signing requests), which you send to a CA to get a certificate.</p>
 <h2 id="list-tab">List Tab<a class="headerlink" href="#list-tab" title="Permanent link">&para;</a></h2>
 <p>Shows key pairs saved in <strong>KeyPair Path</strong>.</p>
 <table>
@@ -2593,6 +2683,35 @@
 <p class="admonition-title">Warning</p>
 <p>"Store private keys unencrypted" is for testing only.</p>
 </div>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Create an RSA key pair and a CSR</strong></p>
+<ol>
+<li>Select <strong>Service &gt; KeyPair Manage</strong>.</li>
+<li>Select <strong>Gen KeyPair</strong>. Choose <strong>RSA</strong> and <strong>2048</strong>, enter a name, and confirm.</li>
+<li>Select the new key pair in the list.</li>
+<li>Select <strong>Make CSR</strong>. Enter the subject, for example <code>CN=www.example.com,O=Example,C=KR</code>.</li>
+<li>Save the CSR and send it to your CA.</li>
+</ol>
+<p><strong>Encrypt a private key file with a password</strong></p>
+<ol>
+<li>Open the <strong>Tools</strong> tab.</li>
+<li>Select the private key in <strong>Private Key</strong>.</li>
+<li>Enter a <strong>Password</strong> and select <strong>Encrypt PrivateKey</strong>.</li>
+<li>The encrypted PKCS#8 key appears in <strong>Enc PriKey</strong>. Save it with <strong>D</strong> or Export.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Back up the KeyPair Path folder. If you lose a private key, you cannot recover it.</li>
+<li>Select <strong>Check KeyPair</strong> to make sure a private key and public key belong together.</li>
+<li>Use <strong>Import</strong> to add keys you made with other tools.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../CERT_MAN_DLG_EN/">Certificate Manage</a></li>
+<li><a href="../MAKE_PRI_KEY_DLG_EN/">Make PrivateKey</a></li>
+<li><a href="../EXPORT_DLG_EN/">Export</a></li>
+<li><a href="../SIGN_VERIFY_DLG_EN/">Sign/Verify</a></li>
+</ul>
 
 
 

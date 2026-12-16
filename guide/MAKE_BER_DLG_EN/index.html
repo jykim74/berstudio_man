@@ -678,6 +678,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -693,6 +704,39 @@
     <span class="md-ellipsis">
       
         How to Make BER
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2436,6 +2480,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2451,6 +2506,39 @@
     <span class="md-ellipsis">
       
         How to Make BER
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2478,6 +2566,14 @@
 <p>The <strong>Make BER</strong> dialog builds a BER-encoded value from a tag and a value. Open it from <strong>Tool &gt; Make BER</strong>.</p>
 <p><img alt="BERStudio Make BER dialog creating an OctetString with value 12345678" src="../../images/make_ber_dlg.png" /></p>
 <p><em>Figure 1. Creating an OCTET STRING.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p>Every BER item has three parts: <strong>Tag</strong> (what type it is), <strong>Length</strong> (how many bytes the value has), and <strong>Value</strong>. <strong>Make BER</strong> builds these bytes for you. Choose the type and enter the value, and the dialog calculates the header and length.</p>
+<p>The tag byte has three parts:</p>
+<ul>
+<li><strong>Class</strong> (2 bits): Universal, Application, Context-specific, or Private.</li>
+<li><strong>Constructed</strong> (1 bit): set when the value contains other BER items.</li>
+<li><strong>Tag number</strong> (5 bits): for example 2 = INTEGER, 4 = OCTET STRING, 16 = SEQUENCE.</li>
+</ul>
 <h2 id="controls">Controls<a class="headerlink" href="#controls" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2548,6 +2644,34 @@
 <p class="admonition-title">Note</p>
 <p>A BOOLEAN value must be one byte. The first byte of a BIT STRING (unused bits) must be <code>00</code>–<code>07</code>. NULL has no value.</p>
 </div>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Make an OCTET STRING</strong></p>
+<ol>
+<li>Select <strong>Tool &gt; Make BER</strong>.</li>
+<li>Set <strong>Class</strong> to <strong>Universal</strong> and <strong>Tag</strong> to <strong>OctetString</strong>.</li>
+<li>Select <strong>Hex</strong> and enter <code>12345678</code> in <strong>Value</strong>.</li>
+<li><strong>BER</strong> shows <code>040412345678</code>: tag <code>04</code>, length <code>04</code>, and the value.</li>
+<li>Select <strong>Make</strong> to open it in the main window.</li>
+</ol>
+<p><strong>Make a context-specific tag [0]</strong></p>
+<ol>
+<li>Set <strong>Class</strong> to <strong>Content-Specific</strong> and enter <code>0</code> as the tag number.</li>
+<li>Select <strong>Constructed</strong> if the value contains other BER items.</li>
+<li>Enter the value and select <strong>Make</strong>.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Use <strong>More Types</strong> to see all Universal types.</li>
+<li>Use <strong>Make Value</strong> to enter an INTEGER as a number or an OID as <code>1.2.3.4</code> instead of Hex.</li>
+<li>BOOLEAN must be one byte (<code>00</code> or <code>FF</code>).</li>
+<li>BIT STRING: the first byte is the number of unused bits (<code>00</code>–<code>07</code>).</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../NUM_CONVERTER_DLG_EN/">Number Converter</a></li>
+<li><a href="../MAINWINDOW_EN/">Main Window</a></li>
+<li><a href="../MAKE_TTLV_DLG_EN/">Make TTLV</a></li>
+</ul>
 
 
 

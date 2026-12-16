@@ -1239,6 +1239,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1254,6 +1265,39 @@
     <span class="md-ellipsis">
       
         How to Calculate
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2436,6 +2480,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2451,6 +2506,39 @@
     <span class="md-ellipsis">
       
         How to Calculate
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2478,6 +2566,13 @@
 <p>The <strong>BN Calculator</strong> performs big-number calculations. Open it from <strong>Cryptography &gt; BN Calculator</strong>.</p>
 <p><img alt="BERStudio BN Calculator dialog with A, B, M operands, operation buttons, and result" src="../../images/bn_calc_dlg.png" /></p>
 <p><em>Figure 1. BN Calculator dialog.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p>Public key algorithms use very large integers (for example, 2048-bit RSA numbers). Normal calculators cannot handle them. The <strong>BN Calculator</strong> does math on big numbers. Use it to check RSA values, test modular arithmetic, or learn how algorithms work.</p>
+<ul>
+<li><strong>Number</strong>: normal integer math.</li>
+<li><strong>Modular</strong>: math modulo <strong>M</strong>, for example <code>A ^ B mod M</code>.</li>
+<li><strong>GF2m</strong>: math in a binary field, used by some elliptic curves.</li>
+</ul>
 <h2 id="controls">Controls<a class="headerlink" href="#controls" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2527,6 +2622,30 @@
 <li>Enter <strong>A</strong>, <strong>B</strong>, and <strong>M</strong> if needed.</li>
 <li>Select an operation button.</li>
 </ol>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Calculate 3^5 mod 7</strong></p>
+<ol>
+<li>Select <strong>Cryptography &gt; BN Calculator</strong>.</li>
+<li>Select <strong>Decimal</strong> and <strong>Modular</strong>.</li>
+<li>Enter <code>3</code> in <strong>A</strong>, <code>5</code> in <strong>B</strong>, and <code>7</code> in <strong>M</strong>.</li>
+<li>Select <strong>A ^ B</strong>. <strong>Result</strong> shows <code>5</code> (243 mod 7).</li>
+</ol>
+<p><strong>Generate a 512-bit prime</strong></p>
+<ol>
+<li>Select <code>512</code> in <strong>Bits</strong> next to <strong>A</strong>.</li>
+<li>Select <strong>GenPrime</strong>. <strong>IsPrime</strong> confirms it.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Use <strong>Send to A/B/M</strong> to reuse a result.</li>
+<li>Division by zero or an invalid inverse shows an error.</li>
+<li><strong>Timer</strong> shows how long the operation took, which is useful for performance tests.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../NUM_CONVERTER_DLG_EN/">Number Converter</a></li>
+<li><a href="../MAKE_PRI_KEY_DLG_EN/">Make PrivateKey</a></li>
+</ul>
 
 
 

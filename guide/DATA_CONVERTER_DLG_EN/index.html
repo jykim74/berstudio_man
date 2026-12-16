@@ -594,6 +594,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -609,6 +620,39 @@
     <span class="md-ellipsis">
       
         How to Convert
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2436,6 +2480,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2451,6 +2506,39 @@
     <span class="md-ellipsis">
       
         How to Convert
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2478,6 +2566,8 @@
 <p>The <strong>Data Converter</strong> converts data between Hex, String, Base64, URL, and Base64URL. Open it from <strong>Tool &gt; Data Converter</strong>.</p>
 <p><img alt="BERStudio Data Converter dialog with input format, conversion format, and output tabs" src="../../images/data_convert_dlg.png" /></p>
 <p><em>Figure 1. Data Converter dialog.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p>The same bytes can be written in many ways. For example, the text <code>ABC</code> is <code>414243</code> in Hex and <code>QUJD</code> in Base64. The <strong>Data Converter</strong> changes one representation into another. It is useful when one tool gives you Base64 and another tool needs Hex.</p>
 <h2 id="controls">Controls<a class="headerlink" href="#controls" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2536,6 +2626,32 @@
 <li>Select the <strong>Conversion Format</strong>.</li>
 <li>Select <strong>Conversion</strong>.</li>
 </ol>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Convert text to Hex</strong></p>
+<ol>
+<li>Select <strong>Tool &gt; Data Converter</strong>.</li>
+<li>Select <strong>String</strong> as the input format and enter <code>ABC</code>.</li>
+<li>Select <strong>Hex</strong> in <strong>Conversion Format</strong>.</li>
+<li>Select <strong>Conversion</strong>. The output is <code>414243</code>.</li>
+</ol>
+<p><strong>Convert Base64 to text</strong></p>
+<ol>
+<li>Select <strong>Base64</strong> and enter <code>SGVsbG8=</code>.</li>
+<li>Select <strong>String</strong> and <strong>Conversion</strong>. The output is <code>Hello</code>.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Use the <strong>Hex Dump</strong> tab to see bytes that are not printable.</li>
+<li>Select <strong>⬆</strong> to chain conversions, for example Base64 → Hex → String.</li>
+<li><strong>URL</strong> format encodes special characters, for example a space becomes <code>%20</code>.</li>
+<li>Files larger than 1 MB cannot be loaded with <strong>Read File</strong>.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../DECODE_DATA_DLG_EN/">Decode BER</a></li>
+<li><a href="../NUM_CONVERTER_DLG_EN/">Number Converter</a></li>
+<li><a href="../BIN_VIEW_DLG_EN/">Binary View</a></li>
+</ul>
 
 
 

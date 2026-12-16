@@ -1408,10 +1408,54 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
         Controls
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2425,10 +2469,54 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
         Controls
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2456,6 +2544,8 @@
 <p>The <strong>Key List</strong> stores symmetric keys. Encrypt/Decrypt, MAC, and OTP can use these keys. Open it from <strong>Service &gt; Key List</strong>.</p>
 <p><img alt="BERStudio Key List dialog with the symmetric key list" src="../../images/key_list_dlg.png" /></p>
 <p><em>Figure 1. Key List dialog.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p>Symmetric keys (for AES, ARIA, HMAC, and so on) are just random bytes, and they are hard to remember. The <strong>Key List</strong> saves them with a name, so you can pick them later in Encrypt/Decrypt, MAC, and OTP instead of typing them.</p>
 <h2 id="controls">Controls<a class="headerlink" href="#controls" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2503,6 +2593,24 @@
 <p class="admonition-title">Tip</p>
 <p>If you leave the key field empty in Encrypt/Decrypt, MAC, or OTP, the Key List opens so you can select a key.</p>
 </div>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Save an AES key and use it</strong></p>
+<ol>
+<li>Select <strong>Service &gt; Key List</strong>.</li>
+<li>Select <strong>Add Key</strong>. Enter a name and a 16-byte or 32-byte key, or generate one.</li>
+<li>Select the key and select <strong>Encrypt/Decrypt</strong>. The dialog opens with this key.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>The keys are stored in <strong>Save Path</strong>. Protect this folder.</li>
+<li>Select <strong>View Key</strong> to check the key value.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../ENC_DEC_DLG_EN/">Encrypt/Decrypt</a></li>
+<li><a href="../GEN_MAC_DLG_EN/">Message Authentication Code</a></li>
+<li><a href="../GEN_OTP_DLG_EN/">OTP Generator</a></li>
+</ul>
 
 
 

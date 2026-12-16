@@ -1998,6 +1998,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2013,6 +2024,39 @@
     <span class="md-ellipsis">
       
         How to Send a Request
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2436,6 +2480,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2451,6 +2506,39 @@
     <span class="md-ellipsis">
       
         How to Send a Request
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2478,6 +2566,8 @@
 <p>The <strong>TTLV Client</strong> sends KMIP requests to a key management server over TLS. Open it from <strong>KMIP &gt; TTLV Client</strong>.</p>
 <p><img alt="BERStudio TTLV Client dialog with KMIP URL, CA cert, client cert and key, request, and response" src="../../images/ttlv_client_dlg.png" /></p>
 <p><em>Figure 1. TTLV Client dialog.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p>KMIP servers usually listen on TCP port <strong>5696</strong> and use <strong>TLS with client certificates</strong>. The TTLV Client opens this connection, sends a KMIP request, and shows the response. Use it to test a key management server or an HSM.</p>
 <h2 id="controls">Controls<a class="headerlink" href="#controls" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2536,6 +2626,28 @@
 <li>Select <strong>TTLV Encoder</strong> to build the request.</li>
 <li>Select <strong>Send</strong> and check the <strong>Response</strong>.</li>
 </ol>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Send a request to a KMIP server</strong></p>
+<ol>
+<li>Select <strong>KMIP &gt; TTLV Client</strong>.</li>
+<li>Enter the server in <strong>KMIP URL</strong>, for example <code>kmip.example.com:5696</code>.</li>
+<li>Select the server <strong>CA cert</strong>, your <strong>Client cert</strong>, and <strong>Client priKey</strong>.</li>
+<li>Select <strong>TTLV Encoder</strong>, build a request (for example <strong>Create</strong>), and select <strong>OK</strong>.</li>
+<li>Select <strong>Send</strong>.</li>
+<li>Select <strong>D</strong> on <strong>Response</strong> to see the result in the tree.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>If the TLS connection fails, check the CA certificate and that the client certificate is accepted by the server.</li>
+<li>Select <strong>Read Main</strong> to send the TTLV message that is open in the main window.</li>
+<li>Check <code>ResultStatus</code> in the response. <code>Success</code> means the operation worked.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../TTLV_ENCODER_DLG_EN/">TTLV Encoder</a></li>
+<li><a href="../TTLV_MAINWINDOW_EN/">TTLV View</a></li>
+<li><a href="../SSL_CHECK_DLG_EN/">SSL Check</a></li>
+</ul>
 
 
 

@@ -1970,6 +1970,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#commands" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1996,6 +2007,39 @@
     <span class="md-ellipsis">
       
         How to Build a Request
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2447,6 +2491,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#commands" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2479,6 +2534,39 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -2500,6 +2588,8 @@
 <p>The <strong>TTLV Encoder</strong> builds KMIP request messages. Open it from <strong>KMIP &gt; TTLV Encoder</strong>.</p>
 <p><img alt="BERStudio TTLV Encoder dialog with authentication, command parameters, and output" src="../../images/ttlv_encoder_dlg.png" /></p>
 <p><em>Figure 1. TTLV Encoder dialog.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p>A full KMIP request has many nested items: a request header, a batch item, the operation, and the payload. Building it by hand is slow. The <strong>TTLV Encoder</strong> builds a complete request from a few fields. Choose the command, fill in the values, and select <strong>Encode</strong>.</p>
 <h2 id="commands">Commands<a class="headerlink" href="#commands" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2585,6 +2675,32 @@
 <li>Select <strong>Encode</strong>.</li>
 <li>Select <strong>OK</strong> to use the request in the <a href="../TTLV_CLIENT_DLG_EN/">TTLV Client</a>.</li>
 </ol>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Create an AES-256 key on the server</strong></p>
+<ol>
+<li>Select <strong>KMIP &gt; TTLV Encoder</strong>.</li>
+<li>Select the <strong>Create</strong> command.</li>
+<li>Set <strong>ObjectType</strong> to SecretKey, <strong>Algorithm</strong> to AES, and <strong>KeyLength</strong> to 32.</li>
+<li>Enter <strong>UserID</strong> and <strong>Password</strong> if the server needs them.</li>
+<li>Select <strong>Encode</strong>. The request appears in <strong>Output</strong>.</li>
+<li>Select <strong>OK</strong> to send it with the <a href="../TTLV_CLIENT_DLG_EN/">TTLV Client</a>.</li>
+</ol>
+<p><strong>Get a key by UUID</strong></p>
+<ol>
+<li>Select <strong>Get</strong>.</li>
+<li>Enter the <strong>UUID</strong> returned by Create.</li>
+<li>Select <strong>Encode</strong>.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Select <strong>D</strong> to check the request in the TTLV tree before you send it.</li>
+<li>Most commands after Create need the <strong>UUID</strong> of the object.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../TTLV_CLIENT_DLG_EN/">TTLV Client</a></li>
+<li><a href="../TTLV_MAINWINDOW_EN/">TTLV View</a></li>
+</ul>
 
 
 

@@ -1689,6 +1689,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1704,6 +1715,39 @@
     <span class="md-ellipsis">
       
         How to Get a Time-Stamp
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2436,6 +2480,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2451,6 +2506,39 @@
     <span class="md-ellipsis">
       
         How to Get a Time-Stamp
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2478,6 +2566,8 @@
 <p>The <strong>TSP Client</strong> requests a time-stamp token from a Time-Stamp Authority (TSA, RFC 3161). Open it from <strong>Protocol &gt; TSP client</strong>.</p>
 <p><img alt="BERStudio TSP Client dialog with TSP URL, policy, input, hash, request, and response" src="../../images/tsp_client_dlg.png" /></p>
 <p><em>Figure 1. TSP Client dialog.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p>A <strong>time-stamp</strong> proves that data existed at a certain time. The client sends a <strong>hash</strong> of the data to a Time-Stamp Authority (TSA). The TSA returns a signed <strong>time-stamp token</strong> (TST) with the hash and the time. The data itself is never sent.</p>
 <h2 id="controls">Controls<a class="headerlink" href="#controls" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2540,6 +2630,28 @@
 <li>Select <strong>Encode</strong> and <strong>Send</strong>.</li>
 <li>Select <strong>Verify</strong> and <strong>TST Information</strong>.</li>
 </ol>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Get a time-stamp for text</strong></p>
+<ol>
+<li>Select <strong>Protocol &gt; TSP client</strong>.</li>
+<li>Enter the <strong>TSP URL</strong> of a TSA.</li>
+<li>Enter the <strong>Input</strong>, for example String <code>hello</code>, and select <strong>SHA256</strong>.</li>
+<li>Select <strong>Use Nonce</strong> and <strong>Encode</strong>, then <strong>Send</strong>.</li>
+<li>Select <strong>Verify</strong>.</li>
+<li>Select <strong>TST Information</strong> to see the time and serial number.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>If the TSA needs a login, enter <strong>Username</strong> and <strong>Password</strong>.</li>
+<li>To trust the TSA certificate, add its CA with <strong>Include CertMan certificates in verification</strong>.</li>
+<li>Some TSAs require a specific <strong>Policy</strong> OID.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../DOC_SIGNER_DLG_EN/">Document Signer</a></li>
+<li><a href="../PDF_SIGNER_DLG_EN/">PDF Signer</a></li>
+<li><a href="../CMS_INFO_DLG_EN/">CMS Information</a></li>
+</ul>
 
 
 

@@ -1155,6 +1155,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1170,6 +1181,39 @@
     <span class="md-ellipsis">
       
         How to Validate
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2436,6 +2480,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2451,6 +2506,39 @@
     <span class="md-ellipsis">
       
         How to Validate
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2478,6 +2566,8 @@
 <p>The <strong>Certificate Path Validation</strong> dialog builds a certificate chain and validates it. Open it from <strong>Cryptography &gt; Certificate Path Validation</strong>.</p>
 <p><img alt="BERStudio Certificate Path Validation dialog with trust certificates, CRL, path list, flag options, and target certificate" src="../../images/cert_pvd_dlg.png" /></p>
 <p><em>Figure 1. Certificate Path Validation dialog.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p>A certificate is trusted only if there is a valid <strong>chain</strong> from it to a trusted root CA: end-entity certificate → intermediate CA → root CA. <strong>Path validation</strong> checks every certificate in this chain: signatures, validity dates, and (optionally) revocation with CRLs and certificate policies.</p>
 <h2 id="controls">Controls<a class="headerlink" href="#controls" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2545,6 +2635,30 @@
 <li>Select <strong>Make Path</strong> to check the chain.</li>
 <li>Set the flags and select <strong>Path Validation</strong>.</li>
 </ol>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Validate a server certificate</strong></p>
+<ol>
+<li>Select <strong>Cryptography &gt; Certificate Path Validation</strong>.</li>
+<li>In <strong>Certificate</strong>, select the server certificate with <strong>Find</strong>.</li>
+<li>Select <strong>Use TrustList</strong> (or choose the root CA in <strong>TrustCert</strong>).</li>
+<li>Add the intermediate CA in <strong>UntrustCert</strong>.</li>
+<li>Select <strong>Make Path</strong>. The chain appears in <strong>Path Tree</strong>.</li>
+<li>To check revocation, add the CRL and select <strong>CRLCheck</strong>.</li>
+<li>Select <strong>Path Validation</strong> and read the result.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>If the path is not built, the intermediate CA is probably missing.</li>
+<li>Turn on online import in <strong>Settings</strong> to download CA certificates and CRLs automatically.</li>
+<li>Use <strong>At Time</strong> to check a certificate at a past date (for example, when a document was signed).</li>
+<li>Select <strong>PartialChain</strong> if you trust an intermediate CA directly.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../CERT_INFO_DLG_EN/">Certificate Information</a></li>
+<li><a href="../CERT_MAN_DLG_EN/">Certificate Manage</a></li>
+<li><a href="../OCSP_CLIENT_DLG_EN/">OCSP Client</a></li>
+</ul>
 
 
 

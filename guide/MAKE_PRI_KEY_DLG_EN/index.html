@@ -1267,6 +1267,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#tabs" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1293,6 +1304,39 @@
     <span class="md-ellipsis">
       
         How to Use
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2447,6 +2491,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#tabs" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2479,6 +2534,39 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -2500,6 +2588,8 @@
 <p>The <strong>Make Private Key</strong> dialog creates a key pair or builds a key from its components. Open it from <strong>Cryptography &gt; Make PrivateKey</strong>.</p>
 <p><img alt="BERStudio Make Private Key dialog on the RSA tab with modulus, exponents, and primes" src="../../images/make_pri_key_dlg.png" /></p>
 <p><em>Figure 1. Make Private Key dialog.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p>A private key is made of numbers. For example, an RSA key has a modulus N, exponents E and D, and primes P and Q. This dialog lets you generate a key or <strong>build a key from these numbers</strong>, then save it in a standard format. It is useful when you get key values from a test vector or a hardware module.</p>
 <h2 id="tabs">Tabs<a class="headerlink" href="#tabs" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2576,6 +2666,27 @@
 <li>Select <strong>Check KeyPair</strong>.</li>
 <li>Select <strong>Export</strong> or <strong>Save to KeyPairMan</strong>.</li>
 </ol>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Build an ECC key from values</strong></p>
+<ol>
+<li>Select <strong>Cryptography &gt; Make PrivateKey</strong> and open the <strong>ECC</strong> tab.</li>
+<li>Enter the <strong>Curve OID</strong> (for example <code>1.2.840.10045.3.1.7</code> for P-256).</li>
+<li>Enter <strong>PrivateKey</strong>, <strong>PubX</strong>, and <strong>PubY</strong> in Hex.</li>
+<li>Select <strong>Check KeyPair</strong> to confirm the values match.</li>
+<li>Select <strong>Export</strong> to save it as a PEM file.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>All key fields use Hex. The RSA exponent field uses decimal (usually <code>65537</code>).</li>
+<li>Select <strong>PublicKey only</strong> to make only a public key.</li>
+<li>Select <strong>Save to KeyPairMan</strong> to use the key in other dialogs.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../KEY_PAIR_MAN_DLG_EN/">KeyPair Manage</a></li>
+<li><a href="../PRI_KEY_INFO_DLG_EN/">Private Key Information</a></li>
+<li><a href="../EXPORT_DLG_EN/">Export</a></li>
+</ul>
 
 
 

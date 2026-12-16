@@ -762,6 +762,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -777,6 +788,39 @@
     <span class="md-ellipsis">
       
         How to Compare
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2436,6 +2480,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2451,6 +2506,39 @@
     <span class="md-ellipsis">
       
         How to Compare
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2478,6 +2566,8 @@
 <p>The <strong>BER Compare</strong> dialog compares two BER files and highlights the differences. Open it from <strong>Tool &gt; BER Compare</strong>.</p>
 <p><img alt="BERStudio BER Compare dialog showing A and B BER trees and their values" src="../../images/ber_compare_dlg.png" /></p>
 <p><em>Figure 1. Comparing two BER files.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p>Two files can look the same but have small differences, for example a different serial number or a different encoding of a name. <strong>BER Compare</strong> decodes both files and compares them node by node. Different nodes are easy to see, so you can find the exact change.</p>
 <h2 id="controls">Controls<a class="headerlink" href="#controls" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2529,6 +2619,26 @@
 <li>Select a node to check its value on both sides.</li>
 </ol>
 <p>Nodes are compared by tag, depth, length form, length, and value.</p>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Compare two certificates</strong></p>
+<ol>
+<li>Select <strong>Tool &gt; BER Compare</strong>.</li>
+<li>Select <strong>Find</strong> for <strong>A File</strong> and choose the first certificate.</li>
+<li>Select <strong>Find</strong> for <strong>B File</strong> and choose the second one.</li>
+<li>Select <strong>Compare</strong>. The status shows if A and B are the same or different.</li>
+<li>Select a node in the A tree. The matching node in the B tree is selected, and both values appear in the value panel.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Turn on <strong>SET order support</strong> when SET items may be in a different order (for example, attributes in a CSR).</li>
+<li>For certificates, CRLs, and CSRs, <a href="../X509_COMPARE_DLG_EN/">X509 Compare</a> shows the differences by field name.</li>
+<li>Select <strong>Clear</strong> before you compare new files.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../X509_COMPARE_DLG_EN/">X509 Compare</a></li>
+<li><a href="../MAINWINDOW_EN/">Main Window</a></li>
+</ul>
 
 
 

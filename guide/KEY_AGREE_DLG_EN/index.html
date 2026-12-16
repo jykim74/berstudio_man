@@ -1071,6 +1071,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1086,6 +1097,39 @@
     <span class="md-ellipsis">
       
         How to Calculate
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2436,6 +2480,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2451,6 +2506,39 @@
     <span class="md-ellipsis">
       
         How to Calculate
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2478,6 +2566,12 @@
 <p>The <strong>Key Agreement</strong> dialog calculates a shared secret with DH or ECDH. Open it from <strong>Cryptography &gt; Key Agreement</strong>.</p>
 <p><img alt="BERStudio Key Agreement dialog with DH parameters and A/B key pairs" src="../../images/key_agree_dlg.png" /></p>
 <p><em>Figure 1. Key Agreement dialog.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p><strong>Key agreement</strong> lets two parties (A and B) create the same secret key over an open network without sending the key. Each party has a private key and a public key. A combines its private key with B's public key, and B combines its private key with A's public key. Both get the same <strong>secret key</strong>.</p>
+<ul>
+<li><strong>DH</strong>: classic Diffie-Hellman with a prime <code>p</code> and a generator <code>g</code>.</li>
+<li><strong>ECDH</strong>: the elliptic curve version. It uses shorter keys.</li>
+</ul>
 <h2 id="controls">Controls<a class="headerlink" href="#controls" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2533,6 +2627,26 @@
 <li>Select <strong>A Calculate</strong> or <strong>B Calculate</strong> and <strong>Run</strong>.</li>
 </ol>
 <p>A and B get the same <strong>Secret Key</strong> when they use the same parameters.</p>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Run ECDH between A and B</strong></p>
+<ol>
+<li>Select <strong>Cryptography &gt; Key Agreement</strong> and open the <strong>ECDH</strong> tab.</li>
+<li>Select a curve, for example <code>prime256v1</code>.</li>
+<li>Select <strong>GenKeyPair</strong> for A and for B.</li>
+<li>Select <strong>A Calculate</strong> and <strong>Run</strong>. Note the <strong>Secret Key</strong>.</li>
+<li>Select <strong>B Calculate</strong> and <strong>Run</strong>. The <strong>Secret Key</strong> is the same.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>A and B must use the same DH parameters or the same curve.</li>
+<li>Use <strong>CheckPubKey</strong> to check a public key from the other party.</li>
+<li>The secret is usually passed to a KDF (see <a href="../KEY_MAN_DLG_EN/">Key Manage</a>) to make an encryption key.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../KEY_MAN_DLG_EN/">Key Manage</a></li>
+<li><a href="../KEY_PAIR_MAN_DLG_EN/">KeyPair Manage</a></li>
+</ul>
 
 
 

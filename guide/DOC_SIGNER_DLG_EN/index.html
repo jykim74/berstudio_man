@@ -1492,6 +1492,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#common-controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1540,6 +1551,39 @@
     <span class="md-ellipsis">
       
         How to Sign (CMS)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2469,6 +2513,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#common-controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2523,6 +2578,39 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -2544,6 +2632,13 @@
 <p>The <strong>Document Signer</strong> signs and verifies data in CMS, JSON (JWS), and XML formats. Open it from <strong>Service &gt; Document Signer</strong>.</p>
 <p><img alt="BERStudio Document Signer dialog on the CMS tab with source data, CMS flags, and output data" src="../../images/doc_signer_dlg.png" /></p>
 <p><em>Figure 1. Document Signer dialog.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p>The <strong>Document Signer</strong> signs and checks documents in three common formats:</p>
+<ul>
+<li><strong>CMS</strong>: binary signature format used by S/MIME and many PKI systems. <strong>CADES</strong> adds extra signed attributes for long-term signatures.</li>
+<li><strong>JSON (JWS)</strong>: JSON Web Signature, used by web APIs and JWT.</li>
+<li><strong>XML</strong>: XML Signature (XMLDSig) and XML Encryption.</li>
+</ul>
 <h2 id="common-controls">Common Controls<a class="headerlink" href="#common-controls" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2621,6 +2716,35 @@
 <li>Select the key and the <strong>Hash</strong>.</li>
 <li>Select <strong>Signed</strong> and <strong>Run</strong>.</li>
 </ol>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Sign a file as CMS with a timestamp</strong></p>
+<ol>
+<li>Select <strong>Service &gt; Document Signer</strong> and open the <strong>CMS</strong> tab.</li>
+<li>Select <strong>Source file</strong> and choose the file.</li>
+<li>Select <strong>Use CertMan</strong> to sign with a certificate from Certificate Manage.</li>
+<li>Select <strong>Use TimeStamp</strong> and set the TSA with <strong>TSP</strong>.</li>
+<li>Select <strong>Encode</strong>, the <strong>Signed</strong> command, and <strong>Run</strong>.</li>
+<li>Select <strong>Export</strong> to save the signature.</li>
+</ol>
+<p><strong>Create a JWS</strong></p>
+<ol>
+<li>Open the <strong>JSON</strong> tab.</li>
+<li>Enter a JSON payload, for example <code>{"msg":"hello"}</code>.</li>
+<li>Select <strong>Compute Signature</strong>. The <strong>JWS</strong> appears.</li>
+<li>Select <strong>Verify Signature</strong> to check it.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Select <strong>DETACHED</strong> if the signature must be stored separately from the file.</li>
+<li>Select <strong>View Signer</strong> to see who signed and when.</li>
+<li>For XML, select <strong>CheckBody</strong> first to make sure the XML is valid.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../PKCS7_DLG_EN/">PKCS7</a></li>
+<li><a href="../TSP_CLIENT_DLG_EN/">TSP Client</a></li>
+<li><a href="../PDF_SIGNER_DLG_EN/">PDF Signer</a></li>
+</ul>
 
 
 

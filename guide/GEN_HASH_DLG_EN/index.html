@@ -931,6 +931,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -946,6 +957,39 @@
     <span class="md-ellipsis">
       
         How to Hash
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2436,6 +2480,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2451,6 +2506,39 @@
     <span class="md-ellipsis">
       
         How to Hash
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2478,6 +2566,9 @@
 <p>The <strong>Hash</strong> dialog calculates a digest of text or a file. Open it from <strong>Cryptography &gt; Hash</strong>.</p>
 <p><img alt="BERStudio Hash dialog with input data, algorithm selection, and digest value" src="../../images/gen_hash_dlg.png" /></p>
 <p><em>Figure 1. Hash dialog.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p>A <strong>hash</strong> turns data of any size into a short fixed-size value (the <strong>digest</strong>). The same data always gives the same digest, and a small change gives a completely different digest. Hashes are used to check file integrity and inside digital signatures.</p>
+<p>Common algorithms: SHA-256 (32 bytes), SHA-384, SHA-512, SHA3-256, and SM3. SHAKE128 and SHAKE256 can give any output length.</p>
 <h2 id="controls">Controls<a class="headerlink" href="#controls" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2532,6 +2623,32 @@
 <li>Select <strong>Digest</strong>.</li>
 </ol>
 <p>For data in several parts, select <strong>Init</strong>, then <strong>Update</strong> for each part, then <strong>Final</strong>.</p>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Hash the text "abc" with SHA-256</strong></p>
+<ol>
+<li>Select <strong>Cryptography &gt; Hash</strong>.</li>
+<li>Select <strong>String</strong> as <strong>Input Type</strong> and enter <code>abc</code>.</li>
+<li>Select <strong>SHA256</strong> in <strong>Algorithm</strong>.</li>
+<li>Select <strong>Digest</strong>. The result is <code>BA7816BF8F01CFEA414140DE5DAE2223B00361A396177A9CB410FF61F20015AD</code>.</li>
+</ol>
+<p><strong>Check a downloaded file</strong></p>
+<ol>
+<li>Open the <strong>Input File</strong> tab and select <strong>Find</strong>.</li>
+<li>Choose the file and the algorithm given by the download site.</li>
+<li>Select <strong>Digest</strong> and compare the result with the value on the site.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>The input type matters: the String <code>abc</code> and the Hex <code>abc</code> are different data.</li>
+<li>For large files, select <strong>RunThread</strong> so the window stays responsive.</li>
+<li>SHA-1 and MD5 are not secure for new signatures. Use SHA-256 or stronger.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../GEN_MAC_DLG_EN/">Message Authentication Code</a></li>
+<li><a href="../SIGN_VERIFY_DLG_EN/">Sign/Verify</a></li>
+<li><a href="../SETTINGS_DLG_EN/">Settings</a></li>
+</ul>
 
 
 

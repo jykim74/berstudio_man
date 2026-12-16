@@ -1520,6 +1520,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1568,6 +1579,39 @@
     <span class="md-ellipsis">
       
         How to Sign a PDF
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2469,6 +2513,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2523,6 +2578,39 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -2544,6 +2632,14 @@
 <p>The <strong>PDF Signer</strong> signs and verifies PDF files. It also adds long-term validation data (DSS, VRI, DocTimeStamp) and encrypts PDFs. Open it from <strong>Service &gt; PDF Signer</strong>.</p>
 <p><img alt="BERStudio PDF Signer dialog" src="../../images/pdf_signer_dlg.png" /></p>
 <p><em>Figure 1. PDF Signer dialog.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p>A PDF signature is stored inside the PDF file. It covers a byte range of the file, so any later change is detected. For long-term validity, a PDF can also include:</p>
+<ul>
+<li><strong>Timestamp</strong>: proves when the document was signed.</li>
+<li><strong>DSS</strong> (Document Security Store): certificates, CRLs, and OCSP responses needed to verify later.</li>
+<li><strong>VRI</strong>: validation data linked to a specific signature.</li>
+<li><strong>DocTimeStamp</strong>: a timestamp on the whole document.</li>
+</ul>
 <h2 id="controls">Controls<a class="headerlink" href="#controls" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2630,6 +2726,33 @@
 <li>Set the <strong>Destination PDF</strong>.</li>
 <li>Select <strong>Sign</strong> and choose a certificate.</li>
 </ol>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Sign a PDF with a timestamp</strong></p>
+<ol>
+<li>Select <strong>Service &gt; PDF Signer</strong>.</li>
+<li>Select the PDF with <strong>Find</strong> and select <strong>Get PDF Information</strong>.</li>
+<li>On the <strong>Signature</strong> tab, enter the <strong>Reason</strong> and <strong>Location</strong>, or select <strong>Use Subject DN</strong>.</li>
+<li>Select <strong>Use Timestamp</strong> and set the TSA with <strong>TSP</strong>.</li>
+<li>Enter the <strong>Destination PDF</strong> path.</li>
+<li>Select <strong>Sign</strong> and choose your certificate.</li>
+</ol>
+<p><strong>Verify a signed PDF</strong></p>
+<ol>
+<li>Open the signed PDF and select <strong>Get PDF Information</strong>.</li>
+<li>Open <strong>Verification</strong> and select <strong>Verify</strong>, then <strong>Verify Chain</strong>.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Keep the original PDF. Signing creates a new file.</li>
+<li>If the PDF is password-protected, enter <strong>Source PDF Password</strong> first.</li>
+<li>Select <strong>Make Path</strong> to see the signer's certificate chain.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../DOC_SIGNER_DLG_EN/">Document Signer</a></li>
+<li><a href="../TSP_CLIENT_DLG_EN/">TSP Client</a></li>
+<li><a href="../CERT_PVD_DLG_EN/">Certificate Path Validation</a></li>
+</ul>
 
 
 

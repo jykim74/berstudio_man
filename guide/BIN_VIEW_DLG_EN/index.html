@@ -790,10 +790,54 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
         Controls
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2425,10 +2469,54 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
         Controls
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2456,6 +2544,8 @@
 <p>The <strong>Binary View</strong> dialog shows binary data as Base64, PEM, a hex dump, or raw hex. Open it from <strong>Tool &gt; Binary View</strong> or from the tree context menu.</p>
 <p><img alt="BERStudio Binary View dialog showing data as Base64 text" src="../../images/bin_view_dlg.png" /></p>
 <p><em>Figure 1. Binary View dialog.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p><strong>Binary View</strong> shows bytes in the form you need: Base64 to paste into text, PEM to save as a key or certificate file, or a hex dump to check each byte. You can open it from the tree context menu to view the value of one node.</p>
 <h2 id="controls">Controls<a class="headerlink" href="#controls" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2499,6 +2589,26 @@
 </tr>
 </tbody>
 </table>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Get the PEM text of a certificate</strong></p>
+<ol>
+<li>Open the certificate in the main window.</li>
+<li>Right-click the root node and select <strong>Binary view</strong>.</li>
+<li>Select <strong>Base64</strong> and select <strong>PEM</strong>.</li>
+<li>Select <code>CERTIFICATE</code> as the PEM type.</li>
+<li>Copy the text from the output area.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Address</strong> and <strong>ASCII</strong> work only in Hex mode.</li>
+<li><strong>PEM</strong> works only in Base64 mode.</li>
+<li>The output area is read-only. Use Data Converter to change data.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../TEXT_VIEW_DLG_EN/">Text View</a></li>
+<li><a href="../DATA_CONVERTER_DLG_EN/">Data Converter</a></li>
+</ul>
 
 
 

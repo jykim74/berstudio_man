@@ -2362,6 +2362,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2388,6 +2399,39 @@
     <span class="md-ellipsis">
       
         How to Export
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2445,6 +2489,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2477,6 +2532,39 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -2498,6 +2586,9 @@
 <p>The <strong>Export</strong> dialog saves an object to a file in the format you choose. It opens from the <strong>Export</strong> button in many dialogs, such as Certificate Information, CSR Information, and KeyPair Manage.</p>
 <p><img alt="BERStudio Export dialog for a CSR with Name, Filename, and Export Format set to PEM CSR" src="../../images/export_dlg.png" /></p>
 <p><em>Figure 1. Exporting a CSR in PEM format.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p>Keys, certificates, and other PKI objects can be saved in different file formats. <strong>PEM</strong> is Base64 text with <code>-----BEGIN ...-----</code> lines and is easy to copy and paste. <strong>DER</strong> is the raw binary form. Some formats also protect the private key with a password (PKCS#8 Encrypt, PKCS#12).</p>
+<p>The Export dialog shows only the formats that fit the object you are exporting.</p>
 <h2 id="controls">Controls<a class="headerlink" href="#controls" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2596,6 +2687,29 @@
 <li>Select <strong>OK</strong>.</li>
 </ol>
 <p>Encrypted formats (PKCS8 Encrypt, PKCS12) ask for a password.</p>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Save a private key as an encrypted PKCS#8 file</strong></p>
+<ol>
+<li>Open the Export dialog from KeyPair Manage (<strong>Export</strong>) or from another dialog.</li>
+<li>In <strong>Export Format</strong>, select <strong>PEM PKCS8 Encrypt (*.key)</strong>.</li>
+<li>Select <strong>Find</strong> and choose a file name, for example <code>mykey.key</code>.</li>
+<li>Select <strong>OK</strong>.</li>
+<li>Enter and confirm a new password. The encrypted key is saved.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Use PEM if you want to open the file in a text editor or paste it into a web form.</li>
+<li>Use DER if the other program needs binary data.</li>
+<li>Use PKCS12 (<code>.pfx</code>) to save a certificate and its private key together, for example to import into a browser.</li>
+<li>Select <strong>View</strong> to check the data before you save it.</li>
+<li>Never share an unencrypted private key file.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../KEY_PAIR_MAN_DLG_EN/">KeyPair Manage</a></li>
+<li><a href="../CERT_MAN_DLG_EN/">Certificate Manage</a></li>
+<li><a href="../CERT_INFO_DLG_EN/">Certificate Information</a></li>
+</ul>
 
 
 

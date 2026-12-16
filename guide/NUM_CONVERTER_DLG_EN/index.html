@@ -622,6 +622,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -637,6 +648,39 @@
     <span class="md-ellipsis">
       
         How to Convert
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2436,6 +2480,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2451,6 +2506,39 @@
     <span class="md-ellipsis">
       
         How to Convert
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2478,6 +2566,8 @@
 <p>The <strong>Number Converter</strong> converts a number between binary, decimal, and hexadecimal. Open it from <strong>Tool &gt; Num Converter</strong>.</p>
 <p><img alt="BERStudio Number Converter dialog with Binary, Decimal, and Hex results" src="../../images/num_convert_dlg.png" /></p>
 <p><em>Figure 1. Number Converter dialog.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p>ASN.1 headers and values are often easier to understand in one number system than another. For example, the tag byte <code>0x30</code> is <code>00110000</code> in binary, which shows the class bits, the constructed bit, and the tag number. The <strong>Number Converter</strong> shows the same number in binary, decimal, and hexadecimal at the same time.</p>
 <h2 id="controls">Controls<a class="headerlink" href="#controls" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2544,6 +2634,26 @@
 </tr>
 </tbody>
 </table>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Check the bits of a SEQUENCE tag</strong></p>
+<ol>
+<li>Select <strong>Tool &gt; Num Converter</strong>.</li>
+<li>Select <strong>Hex</strong> and enter <code>30</code>.</li>
+<li><strong>Binary</strong> shows <code>00110000</code>. The first two bits (<code>00</code>) mean Universal class, the third bit (<code>1</code>) means constructed, and the last five bits (<code>10000</code> = 16) mean SEQUENCE.</li>
+<li><strong>Decimal</strong> shows <code>48</code>.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Results update while you type. There is no Convert button.</li>
+<li>Use <strong>⬆</strong> to use a result as the new input.</li>
+<li>An invalid digit (for example <code>G</code> in Hex) shows a warning.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../DATA_CONVERTER_DLG_EN/">Data Converter</a></li>
+<li><a href="../BN_CALC_DLG_EN/">BN Calculator</a></li>
+<li><a href="../MAKE_BER_DLG_EN/">Make BER</a></li>
+</ul>
 
 
 

@@ -402,6 +402,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#how-to-open-ttlv-data" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -428,6 +439,39 @@
     <span class="md-ellipsis">
       
         Tree Context Menu
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2445,6 +2489,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#how-to-open-ttlv-data" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2477,6 +2532,39 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -2498,6 +2586,9 @@
 <p>When the main window opens KMIP TTLV data, the left tree shows the TTLV structure instead of the BER tree. The window title shows <strong>TTLV</strong>.</p>
 <p><img alt="BERStudio main window showing a decoded KMIP TTLV message tree" src="../../images/ttlv_mainwindow.png" /></p>
 <p><em>Figure 1. TTLV view in the main window.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p>KMIP (Key Management Interoperability Protocol) sends messages between a client and a key server. KMIP messages use <strong>TTLV</strong> encoding: each item has a <strong>Tag</strong> (3 bytes), a <strong>Type</strong> (1 byte), a <strong>Length</strong> (4 bytes), and a <strong>Value</strong>. A <code>Structure</code> item contains other items, so a message forms a tree.</p>
+<p>BERStudio shows a TTLV message in the same main window as BER data. Each node shows the tag name (for example <code>RequestMessage</code> or <code>UniqueIdentifier</code>), the type, and the value.</p>
 <h2 id="how-to-open-ttlv-data">How to Open TTLV Data<a class="headerlink" href="#how-to-open-ttlv-data" title="Permanent link">&para;</a></h2>
 <ul>
 <li>Select <strong>KMIP &gt; Decode TTLV</strong> and enter TTLV data. See <a href="../DECODE_TTLV_DLG_EN/">Decode TTLV</a>.</li>
@@ -2537,6 +2628,28 @@
 <li><strong>Delete node</strong> (not available for the root)</li>
 </ul>
 <p>The <strong>Edit</strong> menu commands (Expand, Collapse, Previous/Next Node, Find) also work in the TTLV tree.</p>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Inspect a KMIP request</strong></p>
+<ol>
+<li>Select <strong>KMIP &gt; Decode TTLV</strong>.</li>
+<li>Select <strong>Hex</strong> and paste a KMIP message, for example a request that starts with <code>420078 01</code>.</li>
+<li>Select <strong>Decode</strong>. The tree shows <code>RequestMessage</code> as the root.</li>
+<li>Expand <code>RequestHeader</code> and <code>BatchItem</code> to see the operation and its payload.</li>
+<li>Select a node to see its bytes in the Hex view and its details in the <strong>information</strong> tab.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>If you get "The data is not TTLV format", check that the data starts with a valid tag (<code>42xxxx</code>) and that you selected the correct input format.</li>
+<li>To edit a value, right-click the node and select <strong>Edit node</strong>. To add a child to a Structure, select <strong>Insert node</strong>.</li>
+<li>Select <strong>File &gt; Save</strong> to save the edited message.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../DECODE_TTLV_DLG_EN/">Decode TTLV</a></li>
+<li><a href="../MAKE_TTLV_DLG_EN/">Make TTLV</a></li>
+<li><a href="../TTLV_ENCODER_DLG_EN/">TTLV Encoder</a></li>
+<li><a href="../TTLV_CLIENT_DLG_EN/">TTLV Client</a></li>
+</ul>
 
 
 

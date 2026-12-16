@@ -481,6 +481,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -496,6 +507,39 @@
     <span class="md-ellipsis">
       
         How to Search
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2436,6 +2480,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2451,6 +2506,39 @@
     <span class="md-ellipsis">
       
         How to Search
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2478,6 +2566,8 @@
 <p>The <strong>Find</strong> dialog searches the open BER or TTLV data for a value. Open it from <strong>Edit &gt; Find</strong>.</p>
 <p><img alt="BERStudio Find dialog searching for the string Root with the match highlighted in the Hex view" src="../../images/find_dlg.png" /></p>
 <p><em>Figure 1. Searching for the string "Root". The match is highlighted in the Hex view.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p>A certificate or CMS file can have hundreds of nodes. <strong>Find</strong> helps you jump to the node you need. You can search by value (for example, the text <code>Root</code> or the OID <code>2.5.4.3</code>) and, if needed, also by tag (for example, only <code>UTF8String</code> nodes).</p>
 <h2 id="controls">Controls<a class="headerlink" href="#controls" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2533,6 +2623,33 @@
 <li>To filter by tag, select <strong>Header Check</strong> and set the tag.</li>
 <li>Select <strong>Next</strong> or <strong>Previous</strong>.</li>
 </ol>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Find the Common Name OID in a certificate</strong></p>
+<ol>
+<li>Open a certificate in the main window.</li>
+<li>Select <strong>Edit &gt; Find</strong>.</li>
+<li>In <strong>Search value</strong>, select <strong>OID</strong> and enter <code>2.5.4.3</code> (Common Name).</li>
+<li>Select <strong>Next</strong>. The first matching node is selected in the tree.</li>
+<li>Select <strong>Next</strong> again to find the next match (for example, in the issuer and the subject).</li>
+</ol>
+<p><strong>Find only UTF8String nodes with a value</strong></p>
+<ol>
+<li>Select <strong>Header Check</strong>.</li>
+<li>On the <strong>BER</strong> tab, set <strong>Class</strong> to <strong>Universal</strong> and <strong>Tag</strong> to <strong>UTF8String</strong>.</li>
+<li>Enter the text in <strong>Search value</strong> and select <strong>Next</strong>.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Check <strong>Hex value</strong> to see the bytes that will be searched.</li>
+<li>Clear <strong>Matched</strong> to find a value that is part of a longer value.</li>
+<li>If nothing is found, check the value format (String, Hex, Decimal, OID).</li>
+<li>Select <strong>Edit</strong> to change the value of the found node.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../MAINWINDOW_EN/">Main Window</a></li>
+<li><a href="../TTLV_MAINWINDOW_EN/">TTLV View</a></li>
+</ul>
 
 
 

@@ -706,6 +706,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#supported-formats" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -732,6 +743,39 @@
     <span class="md-ellipsis">
       
         How to Check
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2447,6 +2491,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#supported-formats" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2479,6 +2534,39 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -2500,6 +2588,8 @@
 <p>The <strong>BER format check</strong> dialog finds the PKI format of BER data and checks if it is valid. Open it from <strong>Tool &gt; Check BER</strong>.</p>
 <p><img alt="BERStudio BER format check dialog with the list of supported formats and source input" src="../../images/ber_check_dlg.png" /></p>
 <p><em>Figure 1. BER format check dialog.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p>You may get a file and not know what it is: a certificate, a CSR, or a private key? Or you may need to know if a file is really valid. <strong>BER Check</strong> detects the PKI type of the data and checks if it follows that format.</p>
 <h2 id="supported-formats">Supported Formats<a class="headerlink" href="#supported-formats" title="Permanent link">&para;</a></h2>
 <p>Certificate, CRL, CSR, PublicKey, PrivateKey, PrivateKeyInfo, EncPrivateKey, CMS, PKCS7, OCSP response, and CMP message.</p>
 <h2 id="controls">Controls<a class="headerlink" href="#controls" title="Permanent link">&para;</a></h2>
@@ -2552,6 +2642,32 @@
 <li>Select <strong>Format Check</strong>.</li>
 <li>Select <strong>V</strong> to see details or <strong>D</strong> to decode.</li>
 </ol>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Find out what a file is</strong></p>
+<ol>
+<li>Select <strong>Tool &gt; Check BER</strong>.</li>
+<li>Select <strong>BER file</strong> and <strong>Find</strong>, then choose the file.</li>
+<li>Select <strong>BER Type Check</strong>. The detected type (for example <strong>Certificate</strong>) is selected in the list.</li>
+<li>Select <strong>V</strong> to open the matching detail view.</li>
+</ol>
+<p><strong>Check that a file is a valid CRL</strong></p>
+<ol>
+<li>Load the file.</li>
+<li>Select <strong>CRL</strong> in the format list.</li>
+<li>Select <strong>Format Check</strong>. A message shows success or the error.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>If BER Type Check cannot detect the type, the data may be damaged or in an unsupported format.</li>
+<li>For an encrypted private key, <strong>V</strong> asks for the password.</li>
+<li>Select <strong>D</strong> to see the raw structure in the main window.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../DECODE_DATA_DLG_EN/">Decode BER</a></li>
+<li><a href="../CERT_INFO_DLG_EN/">Certificate Information</a></li>
+<li><a href="../CRL_INFO_DLG_EN/">CRL Information</a></li>
+</ul>
 
 
 

@@ -734,6 +734,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -749,6 +760,39 @@
     <span class="md-ellipsis">
       
         How to Download
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2436,6 +2480,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2451,6 +2506,39 @@
     <span class="md-ellipsis">
       
         How to Download
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2478,6 +2566,8 @@
 <p>The <strong>Get BER from URI</strong> dialog downloads BER data from an HTTP(S) or LDAP address and decodes it in the main window. Open it from <strong>Tool &gt; Get BER from URI</strong>.</p>
 <p><img alt="BERStudio Get BER from URI dialog with URI address, LDAP host information, and LDAP search condition" src="../../images/get_uri_dlg.png" /></p>
 <p><em>Figure 1. Get BER from URI dialog.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p>Certificates point to other resources by URL. The <strong>AIA</strong> extension gives the URL of the issuer CA certificate, and the <strong>CRL Distribution Points</strong> extension gives the URL of the CRL. These URLs use HTTP or LDAP. <strong>Get BER from URI</strong> downloads the data from such a URL and decodes it.</p>
 <h2 id="controls">Controls<a class="headerlink" href="#controls" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2529,6 +2619,32 @@
 <li>Select the <strong>Type</strong> and <strong>Filter</strong>.</li>
 <li>Select <strong>Get</strong>.</li>
 </ol>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Download a CA certificate</strong></p>
+<ol>
+<li>Select <strong>Tool &gt; Get BER from URI</strong>.</li>
+<li>Enter <code>http://i.pki.goog/we2.crt</code> in <strong>URI Address</strong>.</li>
+<li>Select <strong>Get</strong>. The certificate opens in the main window.</li>
+</ol>
+<p><strong>Download a CRL from LDAP</strong></p>
+<ol>
+<li>Select <strong>Use LDAP Host Information</strong>.</li>
+<li>Enter the <strong>Host</strong>, <strong>Port</strong> (usually 389), and the <strong>DN</strong> of the CA entry.</li>
+<li>Select <code>certificateRevocationList</code> as <strong>Type</strong>.</li>
+<li>Select <strong>Get</strong>.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Copy the URL from the AIA or CRL Distribution Points field in Certificate Information.</li>
+<li>If the download fails, check your network, proxy, and firewall.</li>
+<li>For LDAP, the DN must be exact. Check spaces and commas.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../CERT_INFO_DLG_EN/">Certificate Information</a></li>
+<li><a href="../CRL_INFO_DLG_EN/">CRL Information</a></li>
+<li><a href="../CERT_PVD_DLG_EN/">Certificate Path Validation</a></li>
+</ul>
 
 
 

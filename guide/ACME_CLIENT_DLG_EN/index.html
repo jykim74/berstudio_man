@@ -1801,6 +1801,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1816,6 +1827,39 @@
     <span class="md-ellipsis">
       
         How to Issue a Certificate
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2436,6 +2480,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2451,6 +2506,39 @@
     <span class="md-ellipsis">
       
         How to Issue a Certificate
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2478,6 +2566,15 @@
 <p>The <strong>ACME Client</strong> gets certificates from an ACME server, such as Let's Encrypt (RFC 8555). Open it from <strong>Protocol &gt; ACME client</strong>.</p>
 <p><img alt="BERStudio ACME Client dialog with ACME URL, link, user, command, request, and response" src="../../images/acme_client_dlg.png" /></p>
 <p><em>Figure 1. ACME Client dialog.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p><strong>ACME</strong> (RFC 8555) is the protocol used by Let's Encrypt and other CAs to issue TLS certificates automatically. The process is:</p>
+<ol>
+<li>Create an <strong>account</strong> with a key pair.</li>
+<li>Create an <strong>order</strong> for a domain name.</li>
+<li>Prove you control the domain with a <strong>challenge</strong> (<code>http-01</code> or <code>dns-01</code>).</li>
+<li><strong>Finalize</strong> the order with a CSR and download the certificate.</li>
+</ol>
+<p>Every request is signed (JWS) and uses a fresh <strong>nonce</strong> from the server.</p>
 <h2 id="controls">Controls<a class="headerlink" href="#controls" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2542,6 +2639,32 @@
 <li>Confirm each step: newAccount, newOrder, authorization, challenge, finalize, and certificate.</li>
 </ol>
 <p>The challenge must be reachable by the ACME server. Use <strong>DNS Check</strong> or <strong>ChallTest</strong> to test it first.</p>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Test with a staging server</strong></p>
+<ol>
+<li>Enter a staging directory URL, for example <code>https://acme-staging-v02.api.letsencrypt.org/directory</code>.</li>
+<li>Select <strong>Directory</strong>, then <strong>Get Nonce</strong>.</li>
+<li>On <strong>User</strong>, enter your email and add <code>example.com</code> in <strong>DNS</strong>.</li>
+<li>Select <strong>Issue Certificate</strong> and follow the steps.</li>
+</ol>
+<p><strong>Run one command manually</strong></p>
+<ol>
+<li>Select a <strong>Command</strong>, for example <code>newAccount</code>.</li>
+<li>Select <strong>Make</strong>, check the <strong>Request</strong>, and select <strong>Send</strong>.</li>
+<li>Read the <strong>Response</strong> and <strong>HTTP Status</strong>.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Use a staging server for tests to avoid rate limits.</li>
+<li>Select <strong>Change nonce automatically</strong> so each request uses a new nonce.</li>
+<li>The challenge must be reachable from the internet. Use <strong>DNS Check</strong> to check DNS records.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../CERT_MAN_DLG_EN/">Certificate Manage</a></li>
+<li><a href="../KEY_PAIR_MAN_DLG_EN/">KeyPair Manage</a></li>
+<li><a href="../SSL_CHECK_DLG_EN/">SSL Check</a></li>
+</ul>
 
 
 

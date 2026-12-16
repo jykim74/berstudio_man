@@ -2252,10 +2252,54 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
         Controls
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2425,10 +2469,54 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
         Controls
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2456,6 +2544,8 @@
 <p>The <strong>CRL information</strong> dialog shows a Certificate Revocation List (CRL). Open it from <strong>File &gt; Open CRL</strong> or from <strong>V</strong> buttons in other dialogs.</p>
 <p><img alt="BERStudio CRL information dialog with CRL fields and the revoked certificate list" src="../../images/crl_info_dlg.png" /></p>
 <p><em>Figure 1. CRL information dialog.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p>A <strong>CRL</strong> (Certificate Revocation List) is a list signed by a CA. It contains the serial numbers of certificates that are no longer valid, with the date and reason. CRLs have <strong>thisUpdate</strong> and <strong>nextUpdate</strong> dates. After nextUpdate, you should download a new CRL.</p>
 <h2 id="controls">Controls<a class="headerlink" href="#controls" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2495,6 +2585,25 @@
 </tr>
 </tbody>
 </table>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Check if a serial number is revoked</strong></p>
+<ol>
+<li>Select <strong>File &gt; Open CRL</strong> and choose the file.</li>
+<li>On the <strong>CRL</strong> tab, check the issuer and the update dates.</li>
+<li>Open the <strong>Revoke</strong> tab and look for the serial number.</li>
+<li>Select <strong>Verify CRL</strong> and choose the issuer CA certificate.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>An empty Revoke list means no certificates are revoked.</li>
+<li>Select <strong>Save to CertMan</strong> to use the CRL in path validation.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../CERT_PVD_DLG_EN/">Certificate Path Validation</a></li>
+<li><a href="../GET_URI_DLG_EN/">Get BER from URI</a></li>
+<li><a href="../CERT_MAN_DLG_EN/">Certificate Manage</a></li>
+</ul>
 
 
 

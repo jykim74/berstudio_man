@@ -987,6 +987,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1002,6 +1013,39 @@
     <span class="md-ellipsis">
       
         How to Encrypt
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2436,6 +2480,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2451,6 +2506,39 @@
     <span class="md-ellipsis">
       
         How to Encrypt
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2478,6 +2566,14 @@
 <p>The <strong>Encrypt / Decrypt</strong> dialog runs symmetric encryption and decryption on data or files. Open it from <strong>Cryptography &gt; Encrypt/Decrypt</strong>.</p>
 <p><img alt="BERStudio Encrypt/Decrypt dialog with input data, key, IV, AEAD options, and output data" src="../../images/enc_dec_dlg.png" /></p>
 <p><em>Figure 1. Encrypt / Decrypt dialog.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p><strong>Symmetric encryption</strong> uses the same secret key to encrypt and decrypt. You choose:</p>
+<ul>
+<li><strong>Algorithm</strong>: AES, ARIA, SEED, or SM4.</li>
+<li><strong>Mode</strong>: how blocks are chained. CBC and CTR are common. ECB is not safe for real data.</li>
+<li><strong>IV</strong>: a random start value. Use a new IV for every message.</li>
+<li><strong>AEAD</strong> modes (GCM, CCM) also protect integrity. They create a <strong>Tag</strong>, which is needed to decrypt.</li>
+</ul>
 <h2 id="controls">Controls<a class="headerlink" href="#controls" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2537,6 +2633,34 @@
 <li>Select <strong>Encrypt</strong> and run the operation.</li>
 </ol>
 <p>To decrypt, select <strong>Decrypt</strong>, enter the ciphertext and, for AEAD, the <strong>Tag</strong>.</p>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Encrypt text with AES-128-CBC</strong></p>
+<ol>
+<li>Select <strong>Cryptography &gt; Encrypt/Decrypt</strong>.</li>
+<li>Enter String <code>Hello World</code> in the input.</li>
+<li>Enter a 16-byte Hex key, for example <code>000102030405060708090A0B0C0D0E0F</code>.</li>
+<li>Enter a 16-byte Hex IV.</li>
+<li>Select <strong>AES</strong> and <strong>CBC</strong>, and select <strong>Padding</strong>.</li>
+<li>Select <strong>Encrypt</strong>. The ciphertext appears in <strong>Output Data</strong>.</li>
+</ol>
+<p><strong>Decrypt it again</strong></p>
+<ol>
+<li>Select <strong>⬆</strong> to move the ciphertext to the input.</li>
+<li>Select <strong>Decrypt</strong> and run it with the same key and IV. You get <code>Hello World</code> back.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Key length: AES-128 = 16 bytes, AES-192 = 24 bytes, AES-256 = 32 bytes. SEED and SM4 = 16 bytes.</li>
+<li>CBC and ECB need <strong>Padding</strong> if the data is not a multiple of 16 bytes.</li>
+<li>With GCM, keep the <strong>Tag</strong>. Decryption fails if the tag or AAD is wrong.</li>
+<li>For files, use the <strong>Input File</strong> tab and set a destination file.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../KEY_LIST_DLG_EN/">Key List</a></li>
+<li><a href="../GEN_MAC_DLG_EN/">Message Authentication Code</a></li>
+<li><a href="../PUB_ENC_DEC_DLG_EN/">PubKey Encrypt/Decrypt</a></li>
+</ul>
 
 
 

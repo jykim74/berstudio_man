@@ -1043,6 +1043,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1058,6 +1069,39 @@
     <span class="md-ellipsis">
       
         How to Use
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2436,6 +2480,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2451,6 +2506,39 @@
     <span class="md-ellipsis">
       
         How to Use
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2478,6 +2566,13 @@
 <p>The <strong>PubKey Encrypt/Decrypt</strong> dialog encrypts data with a public key and decrypts it with the private key. It supports RSA, SM2, and ECDSA (ECIES). Open it from <strong>Cryptography &gt; PubKey Encrypt/Decrypt</strong>.</p>
 <p><img alt="BERStudio PubKey Encrypt/Decrypt dialog with input data, key selection, ECIES parameters, and output data" src="../../images/pub_enc_dec_dlg.png" /></p>
 <p><em>Figure 1. PubKey Encrypt/Decrypt dialog.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p><strong>Public key encryption</strong> uses two keys. Anyone can encrypt with the <strong>public key</strong>, but only the owner of the <strong>private key</strong> can decrypt. It is usually used to encrypt small data, such as a symmetric key.</p>
+<ul>
+<li><strong>RSA</strong>: choose V15 (PKCS#1 v1.5) or OAEP padding. OAEP is recommended.</li>
+<li><strong>SM2</strong>: Chinese standard elliptic curve encryption.</li>
+<li><strong>ECIES</strong> (ECDSA keys): creates extra values (IV, Tag, ephemeral PublicKey) that you need for decryption.</li>
+</ul>
 <h2 id="controls">Controls<a class="headerlink" href="#controls" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2537,6 +2632,32 @@
 <p class="admonition-title">Note</p>
 <p>For ECIES, keep the IV, Tag, and PublicKey with the ciphertext. You need them to decrypt.</p>
 </div>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Encrypt with RSA-OAEP</strong></p>
+<ol>
+<li>Select <strong>Cryptography &gt; PubKey Encrypt/Decrypt</strong>.</li>
+<li>Select <strong>Encrypt</strong> and enter String <code>secret data</code>.</li>
+<li>Choose the certificate or public key in <strong>Cert or PubKey</strong>.</li>
+<li>Select <strong>OAEP</strong> and run <strong>Encrypt</strong>.</li>
+</ol>
+<p><strong>Decrypt</strong></p>
+<ol>
+<li>Select <strong>⬆</strong> to move the result to the input.</li>
+<li>Select <strong>Decrypt</strong> and choose the matching <strong>PrivateKey</strong>.</li>
+<li>Select <strong>OAEP</strong> and run <strong>Decrypt</strong>. You get <code>secret data</code> back.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>RSA can encrypt only a small amount of data (for a 2048-bit key with OAEP, about 190 bytes).</li>
+<li>Decryption must use the same padding (V15 or OAEP) as encryption.</li>
+<li>For ECIES, copy the IV, Tag, and PublicKey together with the ciphertext.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../SIGN_VERIFY_DLG_EN/">Sign/Verify</a></li>
+<li><a href="../ENC_DEC_DLG_EN/">Encrypt/Decrypt</a></li>
+<li><a href="../KEY_PAIR_MAN_DLG_EN/">KeyPair Manage</a></li>
+</ul>
 
 
 

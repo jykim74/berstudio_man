@@ -650,6 +650,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -665,6 +676,39 @@
     <span class="md-ellipsis">
       
         How to Look Up
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2436,6 +2480,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2451,6 +2506,39 @@
     <span class="md-ellipsis">
       
         How to Look Up
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2478,6 +2566,8 @@
 <p>The <strong>OID Information</strong> dialog looks up an Object Identifier (OID). Open it from <strong>Tool &gt; OID Information</strong>.</p>
 <p><img alt="BERStudio OID Information dialog showing OID, OID Hex, short name, long name, and NID" src="../../images/oid_info_dlg.png" /></p>
 <p><em>Figure 1. OID Information dialog.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p>An <strong>OID</strong> (Object Identifier) is a unique number that names an algorithm, an attribute, or an extension. For example, <code>1.2.840.113549.1.1.11</code> means <code>sha256WithRSAEncryption</code>. In BER data you only see the encoded bytes (<code>06 09 2A 86 48 86 F7 0D 01 01 0B</code>). <strong>OID Information</strong> converts between the dotted number, the encoded bytes, and the names.</p>
 <h2 id="controls">Controls<a class="headerlink" href="#controls" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2527,6 +2617,29 @@
 <li>Enter the value. The results appear as you type.</li>
 </ol>
 <p>Unknown OIDs show only the encoded values.</p>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Find the name of an OID</strong></p>
+<ol>
+<li>Select <strong>Tool &gt; OID Information</strong>.</li>
+<li>Select <strong>OID</strong> and enter <code>2.5.4.3</code>.</li>
+<li><strong>Short Name</strong> shows <code>CN</code> and <strong>Long Name</strong> shows <code>commonName</code>.</li>
+</ol>
+<p><strong>Find the OID of a name</strong></p>
+<ol>
+<li>Select <strong>ShortName</strong> and enter <code>rsaEncryption</code>.</li>
+<li><strong>OID</strong> shows <code>1.2.840.113549.1.1.1</code> and <strong>OID Hex</strong> shows <code>06092A864886F70D010101</code>.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>OID Hex</strong> includes the tag <code>06</code> and the length. <strong>OID Value Hex</strong> is only the value bytes.</li>
+<li>If the names are empty, BERStudio does not know this OID. You can add OIDs with an OID config file in <strong>Settings &gt; Advanced</strong>.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../CONTENT_MAIN_EN/">Content Help</a></li>
+<li><a href="../FIND_DLG_EN/">Find</a></li>
+<li><a href="../SETTINGS_DLG_EN/">Settings</a></li>
+</ul>
 
 
 

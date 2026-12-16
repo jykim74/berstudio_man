@@ -1211,6 +1211,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1226,6 +1237,39 @@
     <span class="md-ellipsis">
       
         How to Use
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2436,6 +2480,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2451,6 +2506,39 @@
     <span class="md-ellipsis">
       
         How to Use
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2478,6 +2566,8 @@
 <p>The <strong>VID</strong> dialog creates and verifies a Virtual ID (VID) used in Korean NPKI certificates. Open it from <strong>Cryptography &gt; VID</strong>.</p>
 <p><img alt="BERStudio VID dialog with SSN, random value, hash, VID, and hash content" src="../../images/vid_dlg.png" /></p>
 <p><em>Figure 1. VID dialog.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p>In Korean accredited certificates, the owner's identity number is not stored directly. Instead, the certificate holds a <strong>VID</strong> (Virtual ID): a hash made from the identity number and a random value (R). The random value is stored inside the private key file. To prove identity, you recalculate the VID with the identity number and R, and check that it matches the certificate.</p>
 <h2 id="controls">Controls<a class="headerlink" href="#controls" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2527,6 +2617,25 @@
 <li>Select the <strong>Hash</strong>.</li>
 <li>Select <strong>Make VID</strong>, or enter a <strong>VID</strong> and select <strong>Verify VID</strong>.</li>
 </ol>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Verify a VID</strong></p>
+<ol>
+<li>Select <strong>Cryptography &gt; VID</strong>.</li>
+<li>Enter the identity number in <strong>SSN</strong>.</li>
+<li>Enter the random value (R) from the private key.</li>
+<li>Enter the <strong>VID</strong> from the certificate and select the <strong>Hash</strong>.</li>
+<li>Select <strong>Verify VID</strong>.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>The random value format (Hex, String, Base64) must be correct.</li>
+<li>The identity number is personal data. Clear the dialog when you finish.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../CERT_INFO_DLG_EN/">Certificate Information</a></li>
+<li><a href="../GEN_HASH_DLG_EN/">Hash</a></li>
+</ul>
 
 
 

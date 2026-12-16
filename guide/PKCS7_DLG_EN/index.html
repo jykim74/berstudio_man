@@ -1099,6 +1099,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1125,6 +1136,39 @@
     <span class="md-ellipsis">
       
         How to Verify or Decrypt
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2447,6 +2491,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2479,6 +2534,39 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -2500,6 +2588,14 @@
 <p>The <strong>PKCS7</strong> dialog creates and decodes PKCS#7/CMS messages. Open it from <strong>Cryptography &gt; PKCS7</strong>.</p>
 <p><img alt="BERStudio PKCS7 dialog with source data, certificate and private key, PKCS7 flags, and output data" src="../../images/pkcs7_dlg.png" /></p>
 <p><em>Figure 1. PKCS7 dialog.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p><strong>PKCS#7</strong>, also called <strong>CMS</strong> (Cryptographic Message Syntax), is a standard format for signed or encrypted data. It is used in S/MIME email, code signing, and time-stamping.</p>
+<ul>
+<li><strong>Data</strong>: plain data in a CMS wrapper.</li>
+<li><strong>Digest</strong>: data with its hash.</li>
+<li><strong>Signed</strong>: data with one or more signatures and certificates.</li>
+<li><strong>Enveloped</strong>: data encrypted for a recipient certificate.</li>
+</ul>
 <h2 id="controls">Controls<a class="headerlink" href="#controls" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2564,6 +2660,29 @@
 <li>Keep <strong>Auto Detect</strong> on, or select the command.</li>
 <li>Select keys or trust options as needed and <strong>Run</strong>.</li>
 </ol>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Create and verify a signed message</strong></p>
+<ol>
+<li>Select <strong>Cryptography &gt; PKCS7</strong> and <strong>Encode</strong>.</li>
+<li>Enter String <code>hello</code> in <strong>Source Data</strong>.</li>
+<li>Select the signer <strong>Certificate</strong> and <strong>PrivateKey</strong>.</li>
+<li>Select the <strong>Signed</strong> command and <strong>Run</strong>. The CMS message appears in <strong>Output Data</strong>.</li>
+<li>Select <strong>⬆</strong> to move it to the input, then select <strong>Decode</strong>.</li>
+<li>Keep <strong>Auto Detect</strong> on and select <strong>Run</strong>. The signature is verified and <code>hello</code> is shown.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Select <strong>DETACHED</strong> to create a signature without the data inside. You need the original data to verify it.</li>
+<li>Select <strong>NOVERIFY</strong> to skip certificate chain checks during tests.</li>
+<li>Use <strong>T</strong> on the output to check the CMS type.</li>
+<li>Select <strong>Export</strong> to save the result as <code>.p7b</code> or <code>.der</code>.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../CMS_INFO_DLG_EN/">CMS Information</a></li>
+<li><a href="../DOC_SIGNER_DLG_EN/">Document Signer</a></li>
+<li><a href="../SIGN_VERIFY_DLG_EN/">Sign/Verify</a></li>
+</ul>
 
 
 

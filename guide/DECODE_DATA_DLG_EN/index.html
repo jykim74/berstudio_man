@@ -566,6 +566,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -581,6 +592,39 @@
     <span class="md-ellipsis">
       
         How to Decode
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2436,6 +2480,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2451,6 +2506,39 @@
     <span class="md-ellipsis">
       
         How to Decode
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2478,6 +2566,13 @@
 <p>The <strong>Decode BER</strong> dialog decodes BER data entered as text and shows it in the main window. Open it from <strong>Tool &gt; Decode BER</strong>.</p>
 <p><img alt="BERStudio Decode BER dialog with a PEM certificate entered in Base64 format" src="../../images/decode_dlg.png" /></p>
 <p><em>Figure 1. Decoding a PEM certificate.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p>Sometimes you do not have a file, only text: a Base64 string from a log, a PEM block from an email, or Hex bytes from a debugger. <strong>Decode BER</strong> turns that text back into bytes and shows the ASN.1 structure in the main window.</p>
+<ul>
+<li><strong>Hex</strong>: two characters per byte, for example <code>3003020101</code>.</li>
+<li><strong>Base64</strong>: standard Base64 text. A PEM block (<code>-----BEGIN CERTIFICATE-----</code>) is also accepted.</li>
+<li><strong>Base64URL</strong>: URL-safe Base64 that uses <code>-</code> and <code>_</code> (used in JWT and ACME).</li>
+</ul>
 <h2 id="controls">Controls<a class="headerlink" href="#controls" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2524,6 +2619,33 @@
 <li>Select <strong>Decode</strong>.</li>
 </ol>
 <p>If the text does not match the selected format, an error is shown.</p>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Decode a small INTEGER</strong></p>
+<ol>
+<li>Select <strong>Tool &gt; Decode BER</strong>.</li>
+<li>Select <strong>Hex</strong>.</li>
+<li>Enter <code>020101</code>.</li>
+<li>Select <strong>Decode</strong>. The main window shows <code>Integer 1</code>.</li>
+</ol>
+<p><strong>Decode a PEM certificate</strong></p>
+<ol>
+<li>Copy the whole PEM block, including the <code>BEGIN</code> and <code>END</code> lines.</li>
+<li>Select <strong>Base64</strong> and paste it.</li>
+<li>Check that <strong>Len</strong> shows a value (for example <code>971</code>).</li>
+<li>Select <strong>Decode</strong>.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>"Format error" usually means the selected format is wrong. Try <strong>Base64</strong> instead of <strong>Hex</strong>, or the other way around.</li>
+<li>Spaces and line breaks in the input are ignored.</li>
+<li>You can drag a file onto the dialog to load it.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../MAINWINDOW_EN/">Main Window</a></li>
+<li><a href="../DATA_CONVERTER_DLG_EN/">Data Converter</a></li>
+<li><a href="../BER_CHECK_DLG_EN/">BER Check</a></li>
+</ul>
 
 
 

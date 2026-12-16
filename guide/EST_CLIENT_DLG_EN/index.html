@@ -1829,6 +1829,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#commands" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1855,6 +1866,39 @@
     <span class="md-ellipsis">
       
         How to Enroll
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2447,6 +2491,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#commands" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2479,6 +2534,39 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -2500,6 +2588,8 @@
 <p>The <strong>EST Client</strong> requests certificates with Enrollment over Secure Transport (EST, RFC 7030). Open it from <strong>Protocol &gt; EST client</strong>.</p>
 <p><img alt="BERStudio EST Client dialog with EST URL, CA cert, certificate and key, authorization, request, and response" src="../../images/est_client_dlg.png" /></p>
 <p><em>Figure 1. EST Client dialog.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p><strong>EST</strong> (Enrollment over Secure Transport, RFC 7030) requests certificates over HTTPS. It is a modern replacement for SCEP. The client can authenticate with a user ID and password or with an existing certificate (TLS client authentication).</p>
 <h2 id="commands">Commands<a class="headerlink" href="#commands" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2577,6 +2667,27 @@
 <li>Select <strong>simpleenroll</strong>, <strong>Make</strong>, and <strong>Send</strong>.</li>
 <li>Select <strong>View Certificate</strong>.</li>
 </ol>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Enroll a new certificate</strong></p>
+<ol>
+<li>Select <strong>Protocol &gt; EST client</strong>.</li>
+<li>Enter the <strong>EST URL</strong> and select <strong>Get CA</strong>.</li>
+<li>Select your <strong>Private Key</strong>.</li>
+<li>If needed, select <strong>EST Server requires authorization</strong> and enter <strong>UserID</strong> and <strong>Passwd</strong>.</li>
+<li>Select <strong>simpleenroll</strong> and <strong>Make</strong>, then <strong>Send</strong>.</li>
+<li>Select <strong>View Certificate</strong>.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Use <strong>simplereenroll</strong> with your current certificate to renew it.</li>
+<li>Use <strong>csrattrs</strong> to see which CSR attributes the server needs.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../SCEP_CLIENT_DLG_EN/">SCEP Client</a></li>
+<li><a href="../CMP_CLIENT_DLG_EN/">CMP Client</a></li>
+<li><a href="../KEY_PAIR_MAN_DLG_EN/">KeyPair Manage</a></li>
+</ul>
 
 
 

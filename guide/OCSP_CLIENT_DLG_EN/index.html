@@ -1633,6 +1633,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1648,6 +1659,39 @@
     <span class="md-ellipsis">
       
         How to Check a Certificate
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2436,6 +2480,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2451,6 +2506,39 @@
     <span class="md-ellipsis">
       
         How to Check a Certificate
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2478,6 +2566,8 @@
 <p>The <strong>OCSP Client</strong> checks the revocation status of a certificate with an OCSP server. Open it from <strong>Protocol &gt; OCSP client</strong>.</p>
 <p><img alt="BERStudio OCSP Client dialog with OCSP URL, CA cert, certificate, request, verify flags, and response" src="../../images/ocsp_client_dlg.png" /></p>
 <p><em>Figure 1. OCSP Client dialog.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p><strong>OCSP</strong> (Online Certificate Status Protocol, RFC 6960) asks a CA server if a certificate is <strong>good</strong>, <strong>revoked</strong>, or <strong>unknown</strong>. It is faster than downloading a full CRL. The request needs the certificate and its issuer CA certificate. The URL of the OCSP server is usually in the certificate's <strong>AIA</strong> extension.</p>
 <h2 id="controls">Controls<a class="headerlink" href="#controls" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2548,6 +2638,28 @@
 <li>Select <strong>Encode</strong> and <strong>Send</strong>.</li>
 <li>Select <strong>Verify</strong>, then <strong>View Response</strong> to see the status.</li>
 </ol>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Check if a certificate is revoked</strong></p>
+<ol>
+<li>Select <strong>Protocol &gt; OCSP client</strong>.</li>
+<li>Select the certificate in <strong>Certificate</strong>.</li>
+<li>Select <strong>Set OCSP URL from AIA</strong> and <strong>Set CA from AIA</strong>.</li>
+<li>Select <strong>Use Nonce</strong> and <strong>Encode</strong>, then <strong>Send</strong>.</li>
+<li>Select <strong>Verify</strong> to check the response signature.</li>
+<li>Select <strong>View Response</strong>. The status is shown for the certificate.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>If <strong>Set CA from AIA</strong> fails, download the CA certificate and select it in <strong>CA cert</strong>.</li>
+<li>Some OCSP servers do not support nonces. Clear <strong>Use Nonce</strong> if the server returns an error.</li>
+<li>Select <strong>Auto send</strong> to send the request right after Encode.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../OCSP_RSP_DLG_EN/">OCSP Response</a></li>
+<li><a href="../CERT_INFO_DLG_EN/">Certificate Information</a></li>
+<li><a href="../CERT_PVD_DLG_EN/">Certificate Path Validation</a></li>
+</ul>
 
 
 

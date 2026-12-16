@@ -1942,6 +1942,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1957,6 +1968,39 @@
     <span class="md-ellipsis">
       
         How to Make TTLV
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2436,6 +2480,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What It Does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#controls" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2451,6 +2506,39 @@
     <span class="md-ellipsis">
       
         How to Make TTLV
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Example
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-and-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips and Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-guides" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Guides
       
     </span>
   </a>
@@ -2478,6 +2566,40 @@
 <p>The <strong>Make TTLV</strong> dialog creates one KMIP TTLV item from a tag, type, and value. Open it from <strong>KMIP &gt; Make TTLV</strong>. It also opens when you insert or edit a node in the TTLV tree.</p>
 <p><img alt="BERStudio Make TTLV dialog with tag, type, length, value, header, and TTLV output" src="../../images/make_ttlv_dlg.png" /></p>
 <p><em>Figure 1. Make TTLV dialog.</em></p>
+<h2 id="what-it-does">What It Does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<p>Each TTLV item has four parts:</p>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Size</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tag</td>
+<td>3 bytes</td>
+<td><code>420094</code> = UniqueIdentifier</td>
+</tr>
+<tr>
+<td>Type</td>
+<td>1 byte</td>
+<td><code>07</code> = TextString</td>
+</tr>
+<tr>
+<td>Length</td>
+<td>4 bytes</td>
+<td><code>00000005</code></td>
+</tr>
+<tr>
+<td>Value</td>
+<td>padded to 8 bytes</td>
+<td><code>3132333435000000</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Make TTLV</strong> calculates the header and padding for you.</p>
 <h2 id="controls">Controls<a class="headerlink" href="#controls" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -2523,6 +2645,27 @@
 <li>Enter the <strong>Value</strong>.</li>
 <li>Check the <strong>TTLV</strong> output and select <strong>OK</strong>.</li>
 </ol>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p><strong>Make a UniqueIdentifier item</strong></p>
+<ol>
+<li>Select <strong>KMIP &gt; Make TTLV</strong>.</li>
+<li>Enter the tag <code>420094</code> (UniqueIdentifier).</li>
+<li>Select <strong>TextString</strong> as <strong>Type</strong>.</li>
+<li>Enter <code>12345</code> in <strong>Value</strong>.</li>
+<li>Check <strong>TTLV</strong>. It shows the header <code>42009407 00000005</code> and the padded value.</li>
+<li>Select <strong>OK</strong>.</li>
+</ol>
+<h2 id="tips-and-troubleshooting">Tips and Troubleshooting<a class="headerlink" href="#tips-and-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Values are padded with zeros to a multiple of 8 bytes. <strong>Length</strong> is the real length without padding.</li>
+<li>For a <strong>Structure</strong>, add child items with <strong>Insert node</strong> in the TTLV tree.</li>
+</ul>
+<h2 id="related-guides">Related Guides<a class="headerlink" href="#related-guides" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../TTLV_MAINWINDOW_EN/">TTLV View</a></li>
+<li><a href="../TTLV_ENCODER_DLG_EN/">TTLV Encoder</a></li>
+<li><a href="../MAKE_BER_DLG_EN/">Make BER</a></li>
+</ul>
 
 
 
