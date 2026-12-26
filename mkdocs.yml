@@ -21,7 +21,7 @@ theme:
 extra:
   analytics:
     provider: google
-    property: G-RL3NFF6MPP
+    property: G-GBMDNR3129
 
 markdown_extensions:
   - admonition
