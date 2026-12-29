@@ -2,6 +2,7 @@ site_name: BERStudio Manual
 site_url: https://jykim74.github.io/berstudio_man/
 site_description: BERStudio user manual - ASN.1 BER/DER decoder and editor with PKI, cryptography, PKI protocol, and KMIP TTLV tools.
 site_author: JayKim
+use_directory_urls: false
 
 theme:
   name: material
