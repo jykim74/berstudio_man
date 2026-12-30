@@ -11,7 +11,7 @@ theme:
   logo: assets/BERStudio_64.png
   custom_dir: overrides
   palette:
-    primary: indigo
+    primary: light green
   features:
     - navigation.sections
     - navigation.top
